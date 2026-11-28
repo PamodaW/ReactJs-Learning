@@ -17,3 +17,10 @@ You can also try [the experimental native React Compiler support in plugin-react
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+##how Things going
+
+1. Created this application (boilerplate) using npx create vite@latest project-name --template react
+2. got the idea about jsx meaning and stuff , if its jsx it means its using javascript + xml
+3. in the App.jsx we have to use anchor tag like this  <>
+4. got simple Idea about the hooks like useState (but weh have to learn more)
