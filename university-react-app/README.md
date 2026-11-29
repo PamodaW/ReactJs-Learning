@@ -23,4 +23,4 @@ If you are developing a production application, we recommend using TypeScript wi
 1. Created this application (boilerplate) using npx create vite@latest project-name --template react
 2. got the idea about jsx meaning and stuff , if its jsx it means its using javascript + xml
 3. in the App.jsx we have to use anchor tag like this  <>
-4. got simple Idea about the hooks like useState (but weh have to learn more)
+4. got simple Idea about the hooks like useState (but we have to learn more)
