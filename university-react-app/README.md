@@ -25,4 +25,7 @@ If you are developing a production application, we recommend using TypeScript wi
 3. in the App.jsx we have to use anchor tag like this  <>
 4. got simple Idea about the hooks like useState (but we have to learn more)
 5. As a example in reactJs think about the function App() , in this we can send arguments thru the functions
-6. 
+6. when we creating props 
+    as a example thing countDisplay is the argument. so we can add props like this
+
+function Button({countDisplay}) or function Button(props.countDisplay)

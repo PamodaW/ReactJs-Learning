@@ -1,5 +1,4 @@
 //This is functional component
-
 import { useState } from 'react'
 
 function Button() {
